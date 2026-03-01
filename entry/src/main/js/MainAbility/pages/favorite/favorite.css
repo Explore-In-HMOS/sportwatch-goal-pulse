@@ -1,0 +1,76 @@
+.container {
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    background-color: #1A3D2B;/* primary_container */
+}
+
+.league-name {
+    font-size: 28px;
+    font-weight: bold;
+    text-color: #FFFFFF;
+}
+
+.header {
+    width: 100%;
+    height: 70px;
+    background-color: #17A34A;
+    justify-content: center;
+    align-items: center;
+}
+
+.list {
+    width: 100%;
+    height: 80%;
+    align-items: center;
+    flex-direction: column;
+    padding: 10px;
+}
+
+.news-item {
+    width: 100%;
+    height: 150px;
+    margin-bottom: 10px;
+}
+
+.news-card {
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    background-color: #1ABC54;/* primary_variant */
+    border-radius: 8px;
+    padding: 12px;
+    border-left-width: 4px;
+    border-left-color: #1ED760;/* primary */
+}
+
+.source-text {
+    font-size: 14px;
+    text-color: #FFFFFF;/* on_primary */
+    background-color: #1A3D2B;/* primary_container */
+    padding-left: 12px;
+    padding-right: 8px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+    align-self: flex-start;
+    font-weight: bold;
+}
+
+.title-text {
+    font-size: 17px;
+    font-weight: bold;
+    text-color: #FFFFFF;/* on_primary */
+    margin-bottom: 8px;
+    lines: 2;
+    text-overflow: ellipsis;
+}
+
+.desc-text {
+    font-size: 17px;
+    text-color: #FFFFFF;/* on_primary */
+    margin-right: 15px;
+    lines: 3;
+    text-overflow: ellipsis;
+}

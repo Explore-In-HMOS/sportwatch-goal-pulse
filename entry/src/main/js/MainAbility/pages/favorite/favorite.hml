@@ -1,0 +1,25 @@
+<div class="container" @swipe="goBack">
+
+    <div class="header">
+        <text class="league-name"> FENERBAHCE </text>
+    </div>
+
+    <list class="list" scrollpage="true">
+
+        <list-item
+                for="{{ newsList }}"
+                class="news-item"
+                type="news_item">
+
+            <div class="news-card">
+                <text class="source-text">{{ $item.source }}</text>
+                <text class="title-text">{{ $item.title }}</text>
+                <text class="desc-text">{{ $item.description }}</text>
+
+            </div>
+
+        </list-item>
+
+    </list>
+
+</div>

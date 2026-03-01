@@ -1,0 +1,48 @@
+<div class="container">
+
+<!-- Splash -->
+    <div class="splash-container" if="{{ showSplash }}">
+        <div class="splash-circle">
+            <text class="splash-icon">⚽</text>
+        </div>
+        <text class="splash-title">Football Live</text>
+        <text class="splash-subtitle">Your Match Companion</text>
+    </div>
+
+<!-- Main Menu -->
+    <div class="main-container" if="{{ showMenu }}">
+
+        <div class="app-header">
+            <text class="app-icon">⚽</text>
+            <text class="app-title">Football Live</text>
+        </div>
+
+        <div class="menu-grid">
+
+            <div class="menu-card" onclick="goStandings">
+                <div class="card-icon standings-icon">🏆</div>
+                <text class="card-title">Standings</text>
+            </div>
+
+            <div class="menu-card" onclick="goFixture">
+                <div class="card-icon fixture-icon">📅</div>
+                <text class="card-title">Fixtures</text>
+            </div>
+
+            <div class="menu-card" onclick="goNews">
+                <div class="card-icon news-icon">📰</div>
+                <text class="card-title">News</text>
+            </div>
+
+            <div class="menu-card" onclick="goFavorite">
+                <div class="card-icon favorite-icon">⭐</div>
+                <text class="card-title">My Team</text>
+            </div>
+
+        </div>
+
+        <text class="footer-text">Select to continue</text>
+
+    </div>
+
+</div>

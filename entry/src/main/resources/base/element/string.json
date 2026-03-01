@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "GoalPulse Lite wearable module"
+    },
+    {
+      "name": "MainAbility_desc",
+      "value": "GoalPulse live matches and standings on your watch"
+    },
+    {
+      "name": "MainAbility_label",
+      "value": "GoalPulse Watch"
+    }
+  ]
+}

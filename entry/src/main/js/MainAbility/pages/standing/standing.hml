@@ -1,0 +1,34 @@
+<div class="container" @swipe="goBack">
+
+    <text class="title">
+        {{ leagueName }}
+    </text>
+
+    <list class="list" scrollpage="true">
+
+        <list-item
+                for="{{ standings }}"
+                class="list-item"
+                type="standings_item">
+
+            <div class="row">
+
+                <text class="rank-text">
+                    {{ $item.rank }}
+                </text>
+
+                <text class="team-text">
+                    {{ $item.team.name }}
+                </text>
+
+                <text class="points-text">
+                    {{ $item.points }}
+                </text>
+
+            </div>
+
+        </list-item>
+
+    </list>
+
+</div>

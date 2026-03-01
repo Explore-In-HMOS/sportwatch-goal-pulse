@@ -1,0 +1,71 @@
+.container {
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    background-color: #1A3D2B;
+}
+
+.header {
+    width: 100%;
+    height: 70px;
+    background-color: #17A34A;
+    justify-content: center;
+    align-items: center;
+}
+
+.league-name {
+    font-size: 28px;
+    font-weight: bold;
+    text-color: #FFFFFF;
+}
+
+.list {
+    width: 100%;
+    height: 340px;
+    flex-direction: column;
+    padding: 10px;
+}
+
+.fixture-item {
+    width: 100%;
+    height: 100px;
+    margin-bottom: 10px;
+}
+
+.fixture-row {
+    width: 100%;
+    height: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #1ABC54;
+    border-radius: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-left-width: 5px;
+    border-left-color: #1ED760;
+}
+
+.time-text {
+    width: 60px;
+    font-size: 22px;
+    font-weight: bold;
+    text-color: #FFFFFF;
+    text-align: center;
+}
+
+.team-text {
+    width: 80px;
+    font-size: 22px;
+    font-weight: bold;
+    text-color: #FFFFFF;
+    text-align: center;
+}
+
+.score-text {
+    width: 60px;
+    font-size: 24px;
+    font-weight: bold;
+    text-color: #FFFFFF;
+    text-align: center;
+}

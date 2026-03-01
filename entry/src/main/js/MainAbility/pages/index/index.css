@@ -1,0 +1,133 @@
+.container {
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  background-color: #1A3D2B;
+}
+
+.splash-container {
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #1A3D2B;
+}
+
+.splash-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 60px;
+  background-color: #1ABC54;
+  justify-content: center;
+  align-items: center;
+  border-width: 4px;
+  border-color: #1ED760;
+  margin-bottom: 20px;
+}
+
+.splash-icon {
+  font-size: 60px;
+}
+
+.splash-title {
+  font-size: 28px;
+  font-weight: bold;
+  text-color: #1ED760;
+  margin-bottom: 8px;
+}
+
+.splash-subtitle {
+  font-size: 14px;
+  text-color: #FFFFFF;
+}
+
+.main-container {
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  padding: 15px;
+}
+
+.app-header {
+  width: 100%;
+  height: 60px;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.app-icon {
+  font-size: 24px;
+  margin-right: 8px;
+}
+
+.app-title {
+  font-size: 22px;
+  font-weight: bold;
+  text-color: #1ED760;
+}
+
+.menu-grid {
+  width: 100%;
+  height: 320px;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.menu-card {
+  width: 100%;
+  height: 70px;
+  flex-direction: row;
+  align-items: center;
+  background-color: #1ABC54;
+  border-radius: 12px;
+  padding-left: 15px;
+  padding-right: 15px;
+  border-left-width: 5px;
+  border-left-color: #1ED760;
+}
+
+.card-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 22px;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  margin-right: 15px;
+}
+
+.standings-icon {
+  background-color: #FFD700;
+}
+
+.fixture-icon {
+  background-color: #00BFFF;
+}
+
+.news-icon {
+  background-color: #FF6B6B;
+}
+
+.favorite-icon {
+  background-color: #FF69B4;
+}
+
+.card-title {
+  flex: 1;
+  font-size: 18px;
+  margin-left: 15px;
+  font-weight: bold;
+  text-color: #FFFFFF;
+}
+
+.footer-text {
+  width: 100%;
+  height: 30px;
+  font-size: 12px;
+  text-color: #888888;
+  text-align: center;
+  margin-top: 10px;
+}

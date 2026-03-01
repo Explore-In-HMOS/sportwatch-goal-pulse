@@ -1,0 +1,28 @@
+<div class="container" @swipe="goBack">
+
+    <div class="header">
+        <text class="league-name"> Fixture </text>
+    </div>
+
+    <list class="list" scrollpage="true">
+
+        <list-item
+                for="{{ fixtures }}"
+                class="fixture-item"
+                type="fixture_item">
+
+            <div class="fixture-row">
+
+                <text class="time-text">{{ $item.displayTime }}</text>
+
+                <text class="team-text">{{ $item.homeTeam }}</text>
+                <text class="score-text">{{ $item.scoreDisplay }}</text>
+                <text class="team-text">{{ $item.awayTeam }}</text>
+
+            </div>
+
+        </list-item>
+
+    </list>
+
+</div>
